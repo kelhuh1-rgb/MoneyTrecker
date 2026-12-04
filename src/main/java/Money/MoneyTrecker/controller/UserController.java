@@ -36,12 +36,12 @@ public class UserController {
         return ResponseEntity.ok(userService.getById(id));
     }
 
-    @PostMapping("/post")
+    @PostMapping
     public ResponseEntity<UserResponse> create(@Valid @RequestBody UserRequest userRequest){
         return ResponseEntity.ok(userService.create(userRequest));
     }
 
-    @DeleteMapping("/delete")
+    @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteById(@PathVariable @Positive long id){
         userService.deleteById(id);
         return ResponseEntity.noContent().build();

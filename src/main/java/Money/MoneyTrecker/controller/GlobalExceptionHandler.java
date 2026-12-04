@@ -28,7 +28,7 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(e.getMessage());
     }
 
-    @ExceptionHandler(ExpenceNotFoundException.class)
+    @ExceptionHandler(RevenueNotFoundException.class)
     public ResponseEntity<String> handleRevenueNotFound(RevenueNotFoundException e){
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(e.getMessage());
     }

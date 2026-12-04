@@ -45,7 +45,7 @@ public class Expence {
         this.id = id;
     }
 
-    public void setAmount(BigDecimal Amount){
+    public void setAmount(BigDecimal amount){
         this.amount = amount;
     }
 
