@@ -26,6 +26,7 @@ public class User {
     @Size(min=8)
     @NotBlank
     private String password;
+    
 
 
     public void setUserName(String userName) {
